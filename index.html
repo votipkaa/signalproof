@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SignalProof Exams</title>
+    <meta
+      name="description"
+      content="SignalProof is a proctored exam platform for students who want to prove mastery without a four-year degree."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="background-noise" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#top">SignalProof</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="#model">Model</a>
+        <a href="#tracks">Tracks</a>
+        <a href="#practice">Practice</a>
+        <a href="#integrity">Integrity</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+      <a class="cta-small" href="#waitlist">Join Waitlist</a>
+    </header>
+
+    <main id="top">
+      <section class="hero reveal">
+        <p class="eyebrow">Proctored competence exams for high-achieving students</p>
+        <h1>Skip the signal. Show the skill.</h1>
+        <p class="hero-text">
+          SignalProof offers difficult, transparent exams in core technical fields.
+          Every track publishes its source material, blueprint, scoring policy, and
+          proctoring requirements.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#tracks">View Exam Tracks</a>
+          <a class="button button-secondary" href="#integrity">How Proctoring Works</a>
+        </div>
+        <div class="hero-stats" role="list" aria-label="Program stats">
+          <div role="listitem">
+            <strong>6</strong>
+            <span>Exam Tracks</span>
+          </div>
+          <div role="listitem">
+            <strong>4</strong>
+            <span>Core Textbooks per Track</span>
+          </div>
+          <div role="listitem">
+            <strong>12+</strong>
+            <span>Supporting References per Track</span>
+          </div>
+          <div role="listitem">
+            <strong>100%</strong>
+            <span>Proctored Test Sessions</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="model" class="panel reveal">
+        <h2>How The Model Works</h2>
+        <div class="grid-steps">
+          <article>
+            <h3>1. Open Syllabus</h3>
+            <p>
+              Each exam track is built from free, open, and highly used textbooks.
+              Candidates know exactly what to study.
+            </p>
+          </article>
+          <article>
+            <h3>2. Tough Exam</h3>
+            <p>
+              The target difficulty is comparable to professional licensure exams,
+              not a typical high school test.
+            </p>
+          </article>
+          <article>
+            <h3>3. Verified Proctoring</h3>
+            <p>
+              Local partner groups run in-person proctoring with standardized
+              identity checks and incident reporting.
+            </p>
+          </article>
+          <article>
+            <h3>4. Public Signal</h3>
+            <p>
+              Score reports show domain-level results so employers and apprenticeship
+              programs can evaluate readiness quickly.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="tracks" class="panel reveal">
+        <div class="panel-head">
+          <h2>Exam Tracks</h2>
+          <p>
+            Track design uses one strict rule: every candidate studies the same public
+            source stack.
+          </p>
+        </div>
+        <div class="track-shell">
+          <div class="track-tabs" id="trackTabs" role="tablist" aria-label="Exam tracks"></div>
+          <article class="track-detail" id="trackDetail" aria-live="polite">
+            <header>
+              <h3 id="trackTitle"></h3>
+              <p id="trackTagline"></p>
+            </header>
+            <dl class="track-metadata" id="trackMetadata"></dl>
+            <div>
+              <h4>Prerequisites</h4>
+              <ul id="trackPrerequisites" class="weighted-list"></ul>
+            </div>
+            <div>
+              <h4>Free Prerequisite Prep Resources</h4>
+              <ul id="trackPrereqResources" class="link-list"></ul>
+            </div>
+            <div>
+              <h4>Exam Blueprint</h4>
+              <ul id="trackDomains" class="weighted-list"></ul>
+            </div>
+            <div>
+              <h4>Core Textbooks (4)</h4>
+              <ul id="trackTextbooks" class="link-list"></ul>
+            </div>
+            <div>
+              <h4>Supporting References (12+)</h4>
+              <ul id="trackResources" class="link-list"></ul>
+            </div>
+            <div>
+              <h4>Assessment Files</h4>
+              <ul id="trackAssessments" class="link-list"></ul>
+            </div>
+            <div>
+              <h4>Sample Questions Preview</h4>
+              <ol id="trackSamplePreview" class="preview-list"></ol>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="practice" class="panel reveal">
+        <h2>Practice and Sample Tests</h2>
+        <p>
+          Practice and sample forms are public during pilot. In production, full forms and
+          advanced practice packs can be moved behind paid candidate accounts.
+        </p>
+        <div id="practiceCatalog" class="practice-grid"></div>
+      </section>
+
+      <section id="integrity" class="panel reveal">
+        <h2>Proctor Network Design</h2>
+        <div class="integrity-grid">
+          <article>
+            <h3>Local Partner Model</h3>
+            <p>
+              Homeschool groups, tutoring centers, and community organizations can
+              become certified proctor sites after training.
+            </p>
+            <ul>
+              <li>ID verification and photo check-in</li>
+              <li>Locked-device and materials policy</li>
+              <li>Incident logging with chain-of-custody forms</li>
+              <li>Random site audits by SignalProof ops</li>
+            </ul>
+          </article>
+          <article>
+            <h3>Anti-Cheating Controls</h3>
+            <ul>
+              <li>Rotating item banks and variable data sets</li>
+              <li>Timed sections with no backtracking where needed</li>
+              <li>Plagiarism and similarity checks for written items</li>
+              <li>Score-forensics review before final release</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="pricing" class="panel reveal">
+        <h2>Launch Pricing</h2>
+        <div class="pricing-grid">
+          <article>
+            <h3>Candidate Fee</h3>
+            <p class="price">$295 per attempt</p>
+            <p>
+              Includes identity verification, exam delivery, and one official digital
+              score report.
+            </p>
+          </article>
+          <article>
+            <h3>Retake Fee</h3>
+            <p class="price">$145</p>
+            <p>
+              Lower cost retake within 180 days. New question set and fresh proctoring.
+            </p>
+          </article>
+          <article>
+            <h3>Proctor Partner Payout</h3>
+            <p class="price">$55 per seated candidate</p>
+            <p>
+              Designed to make local proctor operations financially sustainable.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="waitlist" class="panel reveal">
+        <h2>Waitlist</h2>
+        <p>
+          Collect early users and pilot proctors before building full payment and
+          scheduling workflows.
+        </p>
+        <form id="waitlistForm" class="waitlist-form">
+          <label>
+            Full name
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Interest
+            <select name="role" required>
+              <option value="candidate">Candidate</option>
+              <option value="proctor">Potential proctor partner</option>
+              <option value="employer">Employer / apprenticeship program</option>
+            </select>
+          </label>
+          <label>
+            Preferred track
+            <select name="track" required>
+              <option value="computer-science">Computer Science</option>
+              <option value="accounting">Accounting</option>
+              <option value="finance">Finance</option>
+              <option value="artificial-intelligence">Artificial Intelligence</option>
+              <option value="engineering">Engineering</option>
+              <option value="physics">Physics</option>
+            </select>
+          </label>
+          <button type="submit" class="button button-primary">Save Interest</button>
+          <p id="formStatus" class="form-status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>SignalProof MVP site. Next step: integrate payments, account creation, and exam delivery backend.</p>
+    </footer>
+  </body>
+</html>
